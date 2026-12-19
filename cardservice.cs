@@ -16,6 +16,9 @@ namespace BLACKJACK_FORMS
         public int Coluna => Valor;            // coluna 0 da folha é o verso, então A = 1 ... K = 13
         public int Linha => (int)Naipe;        // 0 copas, 1 ouros, 2 paus, 3 espadas
 
+        // Pontos no blackjack: Ás = 1 (o 11 é decidido ao somar a mão), figuras (J, Q, K) = 10
+        public int Pontos => Math.Min(Valor, 10);
+
         public cardservice(int id)
         {
             Id = id;

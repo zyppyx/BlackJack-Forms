@@ -28,10 +28,13 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form1));
             label1 = new Label();
             local = new Button();
             online = new Button();
             label2 = new Label();
+            pictureBox1 = new PictureBox();
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             SuspendLayout();
             // 
             // label1
@@ -51,7 +54,7 @@
             local.FlatStyle = FlatStyle.Flat;
             local.Font = new Font("Press Start 2P", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
             local.ForeColor = SystemColors.Control;
-            local.Location = new Point(38, 71);
+            local.Location = new Point(38, 41);
             local.Name = "local";
             local.Size = new Size(204, 30);
             local.TabIndex = 1;
@@ -65,7 +68,7 @@
             online.FlatStyle = FlatStyle.Flat;
             online.Font = new Font("Press Start 2P", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
             online.ForeColor = SystemColors.Control;
-            online.Location = new Point(38, 107);
+            online.Location = new Point(38, 77);
             online.Name = "online";
             online.Size = new Size(204, 27);
             online.TabIndex = 2;
@@ -83,12 +86,17 @@
             label2.TabIndex = 3;
             label2.Text = "Copyight 2026 Danilo Tavares - All rights reserved.";
             // 
+            // pictureBox1
+            // 
+            
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = SystemColors.ActiveCaptionText;
             ClientSize = new Size(292, 450);
+            Controls.Add(pictureBox1);
             Controls.Add(label2);
             Controls.Add(online);
             Controls.Add(local);
@@ -97,6 +105,7 @@
             Text = "Form1";
             FormClosed += Form1_FormClosed;
             Load += Form1_Load;
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             ResumeLayout(false);
         }
 
@@ -106,5 +115,6 @@
         private Button local;
         private Button online;
         private Label label2;
+        private PictureBox pictureBox1;
     }
 }

@@ -31,7 +31,9 @@ namespace BLACKJACK_FORMS
 
         private void online_Click(object sender, EventArgs e)
         {
-            MessageBox.Show("Em desenvolvimento, aguarde a próxima atualização.", "Aviso", MessageBoxButtons.OK, MessageBoxIcon.Information);
+            online onlinescreen = new online();
+            onlinescreen.Show();
+            this.Hide();
         }
     }
 }

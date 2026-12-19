@@ -1,0 +1,10 @@
+FROM mcr.microsoft.com/dotnet/sdk:11.0 AS build
+WORKDIR /src
+COPY cardservice.cs thebot.cs ./
+COPY Server/Serv/ Server/Serv/
+RUN dotnet publish Server/Serv/Serv.csproj -c Release -o /app
+
+FROM mcr.microsoft.com/dotnet/aspnet:11.0
+WORKDIR /app
+COPY --from=build /app .
+CMD ASPNETCORE_URLS=http://0.0.0.0:$PORT dotnet Serv.dll

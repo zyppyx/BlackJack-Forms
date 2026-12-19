@@ -1,3 +1,4 @@
 <Solution>
   <Project Path="BLACKJACK FORMS.csproj" />
+  <Project Path="Server\Serv\Serv.csproj" />
 </Solution>

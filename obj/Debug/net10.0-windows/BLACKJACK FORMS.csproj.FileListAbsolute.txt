@@ -1,19 +1,46 @@
+C:\Users\PICHAU\Desktop\C#\BLACKJACK FORMS\obj\Debug\net10.0-windows\BLACKJACK FORMS.csproj.AssemblyReference.cache
+C:\Users\PICHAU\Desktop\C#\BLACKJACK FORMS\obj\Debug\net10.0-windows\BLACKJACK FORMS.g.resources
+C:\Users\PICHAU\Desktop\C#\BLACKJACK FORMS\obj\Debug\net10.0-windows\BLACKJACK_FORMS.bot.resources
+C:\Users\PICHAU\Desktop\C#\BLACKJACK FORMS\obj\Debug\net10.0-windows\BLACKJACK_FORMS.online.resources
+C:\Users\PICHAU\Desktop\C#\BLACKJACK FORMS\obj\Debug\net10.0-windows\BLACKJACK_FORMS.Properties.Resources.resources
+C:\Users\PICHAU\Desktop\C#\BLACKJACK FORMS\obj\Debug\net10.0-windows\BLACKJACK FORMS.csproj.GenerateResource.cache
+C:\Users\PICHAU\Desktop\C#\BLACKJACK FORMS\obj\Debug\net10.0-windows\BLACKJACK FORMS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PICHAU\Desktop\C#\BLACKJACK FORMS\obj\Debug\net10.0-windows\BLACKJACK FORMS.AssemblyInfoInputs.cache
+C:\Users\PICHAU\Desktop\C#\BLACKJACK FORMS\obj\Debug\net10.0-windows\BLACKJACK FORMS.AssemblyInfo.cs
+C:\Users\PICHAU\Desktop\C#\BLACKJACK FORMS\obj\Debug\net10.0-windows\BLACKJACK FORMS.csproj.CoreCompileInputs.cache
+C:\Users\PICHAU\Desktop\C#\BLACKJACK FORMS\obj\Debug\net10.0-windows\BLACKJACK FORMS.sourcelink.json
 C:\Users\PICHAU\Desktop\C#\BLACKJACK FORMS\bin\Debug\net10.0-windows\BLACKJACK FORMS.exe
 C:\Users\PICHAU\Desktop\C#\BLACKJACK FORMS\bin\Debug\net10.0-windows\BLACKJACK FORMS.deps.json
 C:\Users\PICHAU\Desktop\C#\BLACKJACK FORMS\bin\Debug\net10.0-windows\BLACKJACK FORMS.runtimeconfig.json
 C:\Users\PICHAU\Desktop\C#\BLACKJACK FORMS\bin\Debug\net10.0-windows\BLACKJACK FORMS.runtimeconfig.dev.json
 C:\Users\PICHAU\Desktop\C#\BLACKJACK FORMS\bin\Debug\net10.0-windows\BLACKJACK FORMS.dll
 C:\Users\PICHAU\Desktop\C#\BLACKJACK FORMS\bin\Debug\net10.0-windows\BLACKJACK FORMS.pdb
-C:\Users\PICHAU\Desktop\C#\BLACKJACK FORMS\obj\Debug\net10.0-windows\BLACKJACK_FORMS.Form1.resources
-C:\Users\PICHAU\Desktop\C#\BLACKJACK FORMS\obj\Debug\net10.0-windows\BLACKJACK FORMS.csproj.GenerateResource.cache
-C:\Users\PICHAU\Desktop\C#\BLACKJACK FORMS\obj\Debug\net10.0-windows\BLACKJACK FORMS.GeneratedMSBuildEditorConfig.editorconfig
-C:\Users\PICHAU\Desktop\C#\BLACKJACK FORMS\obj\Debug\net10.0-windows\BLACKJACK FORMS.AssemblyInfoInputs.cache
-C:\Users\PICHAU\Desktop\C#\BLACKJACK FORMS\obj\Debug\net10.0-windows\BLACKJACK FORMS.AssemblyInfo.cs
-C:\Users\PICHAU\Desktop\C#\BLACKJACK FORMS\obj\Debug\net10.0-windows\BLACKJACK FORMS.csproj.CoreCompileInputs.cache
+C:\Users\PICHAU\Desktop\C#\BLACKJACK FORMS\bin\Debug\net10.0-windows\Microsoft.AspNetCore.Connections.Abstractions.dll
+C:\Users\PICHAU\Desktop\C#\BLACKJACK FORMS\bin\Debug\net10.0-windows\Microsoft.AspNetCore.Http.Connections.Client.dll
+C:\Users\PICHAU\Desktop\C#\BLACKJACK FORMS\bin\Debug\net10.0-windows\Microsoft.AspNetCore.Http.Connections.Common.dll
+C:\Users\PICHAU\Desktop\C#\BLACKJACK FORMS\bin\Debug\net10.0-windows\Microsoft.AspNetCore.SignalR.Client.dll
+C:\Users\PICHAU\Desktop\C#\BLACKJACK FORMS\bin\Debug\net10.0-windows\Microsoft.AspNetCore.SignalR.Client.Core.dll
+C:\Users\PICHAU\Desktop\C#\BLACKJACK FORMS\bin\Debug\net10.0-windows\Microsoft.AspNetCore.SignalR.Common.dll
+C:\Users\PICHAU\Desktop\C#\BLACKJACK FORMS\bin\Debug\net10.0-windows\Microsoft.AspNetCore.SignalR.Protocols.Json.dll
+C:\Users\PICHAU\Desktop\C#\BLACKJACK FORMS\bin\Debug\net10.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\PICHAU\Desktop\C#\BLACKJACK FORMS\bin\Debug\net10.0-windows\Microsoft.Bcl.TimeProvider.dll
+C:\Users\PICHAU\Desktop\C#\BLACKJACK FORMS\bin\Debug\net10.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\PICHAU\Desktop\C#\BLACKJACK FORMS\bin\Debug\net10.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\PICHAU\Desktop\C#\BLACKJACK FORMS\bin\Debug\net10.0-windows\Microsoft.Extensions.Features.dll
+C:\Users\PICHAU\Desktop\C#\BLACKJACK FORMS\bin\Debug\net10.0-windows\Microsoft.Extensions.Logging.dll
+C:\Users\PICHAU\Desktop\C#\BLACKJACK FORMS\bin\Debug\net10.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\PICHAU\Desktop\C#\BLACKJACK FORMS\bin\Debug\net10.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\PICHAU\Desktop\C#\BLACKJACK FORMS\bin\Debug\net10.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\PICHAU\Desktop\C#\BLACKJACK FORMS\bin\Debug\net10.0-windows\System.Diagnostics.DiagnosticSource.dll
+C:\Users\PICHAU\Desktop\C#\BLACKJACK FORMS\bin\Debug\net10.0-windows\System.IO.Pipelines.dll
+C:\Users\PICHAU\Desktop\C#\BLACKJACK FORMS\bin\Debug\net10.0-windows\System.Net.ServerSentEvents.dll
+C:\Users\PICHAU\Desktop\C#\BLACKJACK FORMS\bin\Debug\net10.0-windows\System.Text.Encodings.Web.dll
+C:\Users\PICHAU\Desktop\C#\BLACKJACK FORMS\bin\Debug\net10.0-windows\System.Text.Json.dll
+C:\Users\PICHAU\Desktop\C#\BLACKJACK FORMS\bin\Debug\net10.0-windows\System.Threading.Channels.dll
+C:\Users\PICHAU\Desktop\C#\BLACKJACK FORMS\bin\Debug\net10.0-windows\runtimes\browser\lib\net10.0\System.Text.Encodings.Web.dll
+C:\Users\PICHAU\Desktop\C#\BLACKJACK FORMS\obj\Debug\net10.0-windows\BLACKJAC.A309FA36.Up2Date
 C:\Users\PICHAU\Desktop\C#\BLACKJACK FORMS\obj\Debug\net10.0-windows\BLACKJACK FORMS.dll
 C:\Users\PICHAU\Desktop\C#\BLACKJACK FORMS\obj\Debug\net10.0-windows\refint\BLACKJACK FORMS.dll
 C:\Users\PICHAU\Desktop\C#\BLACKJACK FORMS\obj\Debug\net10.0-windows\BLACKJACK FORMS.pdb
 C:\Users\PICHAU\Desktop\C#\BLACKJACK FORMS\obj\Debug\net10.0-windows\BLACKJACK FORMS.genruntimeconfig.cache
 C:\Users\PICHAU\Desktop\C#\BLACKJACK FORMS\obj\Debug\net10.0-windows\ref\BLACKJACK FORMS.dll
-C:\Users\PICHAU\Desktop\C#\BLACKJACK FORMS\obj\Debug\net10.0-windows\BLACKJAC.A309FA36.Up2Date
-C:\Users\PICHAU\Desktop\C#\BLACKJACK FORMS\obj\Debug\net10.0-windows\BLACKJACK_FORMS.bot.resources
