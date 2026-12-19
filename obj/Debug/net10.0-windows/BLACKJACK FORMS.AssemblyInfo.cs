@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BLACKJACK FORMS")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+53fc2d41d6d42cafc4f87aea9edb89b3320111b3")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0228d708b92de2eaff83f8c830e00b0e1ced0712")]
 [assembly: System.Reflection.AssemblyProductAttribute("BLACKJACK FORMS")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BLACKJACK FORMS")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
