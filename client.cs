@@ -10,8 +10,8 @@ namespace BLACKJACK_FORMS
     /// </summary>
     public class client : IAsyncDisposable
     {
-        // Porta do launchSettings.json do servidor (perfil "http")
-        public const string EnderecoPadrao = "http://localhost:5201/jogo";
+        // Servidor na Railway. Para testar local, use http://localhost:5201/jogo
+        public const string EnderecoPadrao = "https://blackjack-forms-production.up.railway.app/jogo";
 
         private HubConnection? _conexao;
 

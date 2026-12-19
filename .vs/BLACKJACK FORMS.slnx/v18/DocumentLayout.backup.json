@@ -7,20 +7,24 @@
       "RelativeMoniker": "D:0:0:{22BF17CE-1A7D-2900-C080-C406956BA76B}|BLACKJACK FORMS.csproj|solutionrelative:client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{22BF17CE-1A7D-2900-C080-C406956BA76B}|BLACKJACK FORMS.csproj|c:\\users\\pichau\\desktop\\c#\\blackjack forms\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{22BF17CE-1A7D-2900-C080-C406956BA76B}|BLACKJACK FORMS.csproj|solutionrelative:form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{22BF17CE-1A7D-2900-C080-C406956BA76B}|BLACKJACK FORMS.csproj|c:\\users\\pichau\\desktop\\c#\\blackjack forms\\online.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{22BF17CE-1A7D-2900-C080-C406956BA76B}|BLACKJACK FORMS.csproj|solutionrelative:online.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22BF17CE-1A7D-2900-C080-C406956BA76B}|BLACKJACK FORMS.csproj|c:\\users\\pichau\\desktop\\c#\\blackjack forms\\online.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22BF17CE-1A7D-2900-C080-C406956BA76B}|BLACKJACK FORMS.csproj|solutionrelative:online.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{22BF17CE-1A7D-2900-C080-C406956BA76B}|BLACKJACK FORMS.csproj|C:\\Users\\PICHAU\\Desktop\\C#\\BLACKJACK FORMS\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{22BF17CE-1A7D-2900-C080-C406956BA76B}|BLACKJACK FORMS.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{22BF17CE-1A7D-2900-C080-C406956BA76B}|BLACKJACK FORMS.csproj|C:\\Users\\PICHAU\\Desktop\\C#\\BLACKJACK FORMS\\bot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{22BF17CE-1A7D-2900-C080-C406956BA76B}|BLACKJACK FORMS.csproj|solutionrelative:bot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{22BF17CE-1A7D-2900-C080-C406956BA76B}|BLACKJACK FORMS.csproj|c:\\users\\pichau\\desktop\\c#\\blackjack forms\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22BF17CE-1A7D-2900-C080-C406956BA76B}|BLACKJACK FORMS.csproj|solutionrelative:form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{22BF17CE-1A7D-2900-C080-C406956BA76B}|BLACKJACK FORMS.csproj|c:\\users\\pichau\\desktop\\c#\\blackjack forms\\online.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{22BF17CE-1A7D-2900-C080-C406956BA76B}|BLACKJACK FORMS.csproj|solutionrelative:online.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{22BF17CE-1A7D-2900-C080-C406956BA76B}|BLACKJACK FORMS.csproj|C:\\Users\\PICHAU\\Desktop\\C#\\BLACKJACK FORMS\\bot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{22BF17CE-1A7D-2900-C080-C406956BA76B}|BLACKJACK FORMS.csproj|solutionrelative:bot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
       "AbsoluteMoniker": "D:0:0:{22BF17CE-1A7D-2900-C080-C406956BA76B}|BLACKJACK FORMS.csproj|c:\\users\\pichau\\desktop\\c#\\blackjack forms\\bot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -66,11 +70,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "bot.cs",
               "DocumentMoniker": "C:\\Users\\PICHAU\\Desktop\\C#\\BLACKJACK FORMS\\bot.cs",
               "RelativeDocumentMoniker": "bot.cs",
@@ -86,6 +90,19 @@
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "online.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\PICHAU\\Desktop\\C#\\BLACKJACK FORMS\\online.cs",
+              "RelativeDocumentMoniker": "online.cs",
+              "ToolTip": "C:\\Users\\PICHAU\\Desktop\\C#\\BLACKJACK FORMS\\online.cs [Projeto]",
+              "RelativeToolTip": "online.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T22:36:31.655Z",
+              "EditorCaption": " [Projeto]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "Form1.Designer.cs",
               "DocumentMoniker": "C:\\Users\\PICHAU\\Desktop\\C#\\BLACKJACK FORMS\\Form1.Designer.cs",
               "RelativeDocumentMoniker": "Form1.Designer.cs",
@@ -94,11 +111,12 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAFoAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-19T22:18:51.5Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 14,
               "Title": "BLACKJACK FORMS",
               "DocumentMoniker": "C:\\Users\\PICHAU\\Desktop\\C#\\BLACKJACK FORMS\\BLACKJACK FORMS.csproj",
               "RelativeDocumentMoniker": "BLACKJACK FORMS.csproj",
@@ -117,7 +135,7 @@
               "RelativeDocumentMoniker": "client.cs",
               "ToolTip": "C:\\Users\\PICHAU\\Desktop\\C#\\BLACKJACK FORMS\\client.cs",
               "RelativeToolTip": "client.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAcwBsAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF0AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-25T00:22:03.743Z",
               "EditorCaption": "",
@@ -125,20 +143,21 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 2,
               "Title": "online.cs",
               "DocumentMoniker": "C:\\Users\\PICHAU\\Desktop\\C#\\BLACKJACK FORMS\\online.cs",
               "RelativeDocumentMoniker": "online.cs",
               "ToolTip": "C:\\Users\\PICHAU\\Desktop\\C#\\BLACKJACK FORMS\\online.cs",
               "RelativeToolTip": "online.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAABsAAAALAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-25T00:21:20.699Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "Form1.cs [Design]",
               "DocumentMoniker": "C:\\Users\\PICHAU\\Desktop\\C#\\BLACKJACK FORMS\\Form1.cs",
               "RelativeDocumentMoniker": "Form1.cs",
@@ -151,7 +170,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 11,
               "Title": "thebot.cs",
               "DocumentMoniker": "C:\\Users\\PICHAU\\Desktop\\C#\\BLACKJACK FORMS\\thebot.cs",
               "RelativeDocumentMoniker": "thebot.cs",
@@ -164,7 +183,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 5,
               "Title": "bot.cs [Projeto]",
               "DocumentMoniker": "C:\\Users\\PICHAU\\Desktop\\C#\\BLACKJACK FORMS\\bot.cs",
               "RelativeDocumentMoniker": "bot.cs",
@@ -176,7 +195,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 9,
               "Title": "cardsengine.cs",
               "DocumentMoniker": "C:\\Users\\PICHAU\\Desktop\\C#\\BLACKJACK FORMS\\cardsengine.cs",
               "RelativeDocumentMoniker": "cardsengine.cs",
@@ -189,7 +208,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 10,
               "Title": "cardservice.cs",
               "DocumentMoniker": "C:\\Users\\PICHAU\\Desktop\\C#\\BLACKJACK FORMS\\cardservice.cs",
               "RelativeDocumentMoniker": "cardservice.cs",
@@ -202,7 +221,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 8,
               "Title": "bot.cs [Projeto]",
               "DocumentMoniker": "C:\\Users\\PICHAU\\Desktop\\C#\\BLACKJACK FORMS\\bot.cs",
               "RelativeDocumentMoniker": "bot.cs",
@@ -214,7 +233,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "Form1.cs",
               "DocumentMoniker": "C:\\Users\\PICHAU\\Desktop\\C#\\BLACKJACK FORMS\\Form1.cs",
               "RelativeDocumentMoniker": "Form1.cs",
@@ -227,7 +246,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 13,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\PICHAU\\Desktop\\C#\\BLACKJACK FORMS\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
@@ -240,7 +259,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 12,
               "Title": "Form1.cs [Projeto]",
               "DocumentMoniker": "C:\\Users\\PICHAU\\Desktop\\C#\\BLACKJACK FORMS\\Form1.cs",
               "RelativeDocumentMoniker": "Form1.cs",
